@@ -289,19 +289,19 @@ html:not(.js) .ribbon-group { padding: 0; flex-wrap: wrap; flex: 1; }
     </section>
     <section id="company" class="section-pad company" aria-labelledby="company-title">
       <div class="shell split"><div><p data-l10n="company" class="section-label">Company</p><h2 data-l10n="companyTitle" id="company-title" data-reveal>A company you can verify</h2><p data-l10n="companyText" class="company-copy">W. Center Limited is a limited company registered in Hong Kong. We buy vehicles from VAT-registered European dealers under written contracts and issue our own invoices to buyers. Every client works with us under a signed agreement. We identify the buyer and the source of funds and comply with the sanctions and export-control rules of the European Union. Documents for banks and partners are available on request.</p></div>
-        <dl class="detail-card" data-reveal><div class="detail-row"><dt data-l10n="legalName">Legal name</dt><dd>W. CENTER LIMITED</dd></div><div class="detail-row"><dt data-l10n="registered">Registered in</dt><dd>Hong Kong SAR</dd></div><div class="detail-row"><dt data-l10n="br">Business Registration No.</dt><dd>75532094</dd></div><div class="detail-row"><dt data-l10n="office">Office</dt><dd>Room 7B, One Capital Place, 18 Luard Road, Wan Chai, Hong Kong</dd></div><div class="detail-row"><dt data-l10n="email">E-mail</dt><dd><a class="plain-link" href="mailto:w.center.limited@protonmail.com">w.center.limited@protonmail.com</a></dd></div><div class="detail-row"><dt>WhatsApp</dt><dd><a class="plain-link" href="https://wa.me/19543130963">+1 954 313 0963</a></dd></div></dl>
+        <dl class="detail-card" data-reveal><div class="detail-row"><dt data-l10n="legalName">Legal name</dt><dd>W. CENTER LIMITED</dd></div><div class="detail-row"><dt data-l10n="registered">Registered in</dt><dd>Hong Kong SAR</dd></div><div class="detail-row"><dt data-l10n="br">Business Registration No.</dt><dd>75532094</dd></div><div class="detail-row"><dt data-l10n="office">Office</dt><dd>Room 7B, One Capital Place, 18 Luard Road, Wan Chai, Hong Kong</dd></div><div class="detail-row"><dt data-l10n="email">E-mail</dt><dd><a class="plain-link" href="mailto:info@wcenterlimited.com">info@wcenterlimited.com</a></dd></div><div class="detail-row"><dt>WhatsApp</dt><dd><a class="plain-link" href="https://wa.me/19543130963">+1 954 313 0963</a></dd></div></dl>
       </div>
     </section>
     <section id="contact" class="section-pad" aria-labelledby="contact-title">
       <div class="shell split">
         <div><p data-l10n="contact" class="section-label">Contact</p><h2 data-l10n="contactTitle" id="contact-title" data-reveal>Tell us which car you need</h2>
-          <div class="button-row contact-actions"><a class="btn" href="https://wa.me/19543130963">WhatsApp</a><a data-l10n="emailButton" class="btn " href="mailto:w.center.limited@protonmail.com">Send an e-mail</a></div>
+          <div class="button-row contact-actions"><a class="btn" href="https://wa.me/19543130963">WhatsApp</a><a data-l10n="emailButton" class="btn " href="mailto:info@wcenterlimited.com">Send an e-mail</a></div>
         </div>
-        <form id="enquiry" action="mailto:w.center.limited@protonmail.com" method="post" enctype="text/plain">
+        <form id="enquiry" action="mailto:info@wcenterlimited.com" method="post" enctype="text/plain">
           <div class="fields"><div class="field"><label for="field-name"><span data-l10n="formName">Name or company</span></label><input id="field-name" name="name" maxlength="120" aria-describedby="field-name-error" required autocomplete="name" type="text"><p class="field-error" id="field-name-error" hidden></p></div><div class="field"><label for="field-email"><span data-l10n="email">E-mail</span></label><input id="field-email" name="email" maxlength="254" aria-describedby="field-email-error" required autocomplete="email" type="email"><p class="field-error" id="field-email-error" hidden></p></div><div class="field"><label for="field-model"><span data-l10n="formMake">Make and model</span></label><input id="field-model" name="model" maxlength="120" aria-describedby="field-model-error" required type="text"><p class="field-error" id="field-model-error" hidden></p></div><div class="field"><label for="field-budget"><span data-l10n="formBudget">Budget (EUR)</span> <small>(<span data-l10n="optional">Optional</span>)</small></label><input id="field-budget" name="budget" maxlength="40" aria-describedby="field-budget-error" inputmode="decimal" type="text"><p class="field-error" id="field-budget-error" hidden></p></div><div class="field wide"><label for="field-specification"><span data-l10n="formDetails">Specification, colour and country of delivery</span> <small>(<span data-l10n="optional">Optional</span>)</small></label><textarea id="field-specification" name="specification" maxlength="1200" aria-describedby="field-specification-error" rows="4"></textarea><p class="field-error" id="field-specification-error" hidden></p></div></div>
           <button data-l10n="formSubmit" type="submit" class="btn primary form-submit">Open e-mail draft</button>
           <p data-l10n="formHint" class="form-hint">Your e-mail app opens with your enquiry. Review the details and send it there.</p>
-          <div class="confirmation" id="confirmation" role="status" hidden><p data-l10n="formReady">Your draft is ready. Please send it from your e-mail app.</p><a data-l10n="formAgain" class="plain-link" id="draft-link" href="mailto:w.center.limited@protonmail.com">Open the draft again</a></div>
+          <div class="confirmation" id="confirmation" role="status" hidden><p data-l10n="formReady">Your draft is ready. Please send it from your e-mail app.</p><a data-l10n="formAgain" class="plain-link" id="draft-link" href="mailto:info@wcenterlimited.com">Open the draft again</a></div>
         </form>
       </div>
     </section>
@@ -495,7 +495,7 @@ html:not(.js) .ribbon-group { padding: 0; flex-wrap: wrap; flex: 1; }
   const pauseButton = document.getElementById('ribbon-toggle');
   const confirmation = document.getElementById('confirmation');
   const draftLink = document.getElementById('draft-link');
-  const recipient = 'w.center.limited@protonmail.com';
+  const recipient = 'info@wcenterlimited.com';
   const formFields = [
     ['name', 'formName'], ['email', 'email'], ['model', 'formMake'],
     ['budget', 'formBudget'], ['specification', 'formDetails']
