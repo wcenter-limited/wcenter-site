@@ -4,56 +4,59 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>W. Center Limited</title>
+<meta name="description" content="W. Center Limited, Hong Kong: premium vehicles sourced from established European dealers, with full support from selection to handover to the final buyer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,700;112,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE  occasion: a company website for clients, sellers, banks; calm, exact, premium
-   IDEA   a vehicle delivery dossier: one route from a European dealer to the final buyer
-   PICTURE a premium SUV drawn large on a graphite field, standing on the route with its stations
-   COLOUR white ground, graphite #14171b fields, one signal red #c8102e, steel grey
-   TYPE   Archivo wide 800 + Inter
-   LAYOUT laptop: graphite hero band, title top-left, car full width under it; phone: title, car, buttons */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1114);--ink:light-dark(#14171b,#eef0f2);--soft:light-dark(#5b626b,#a7aeb6);--line:light-dark(#e2e5e9,#262a30);--panel:light-dark(#f4f5f7,#171a1e);--g:#14171b;--g2:#1d2127;--red:#c8102e;--steel:#9aa3ad}
+/* VOICE  occasion: a company site read by clients, dealers and banks; quiet, exact, premium
+   IDEA   a vehicle delivery dossier: a technical drawing of the car with the checks marked on it
+   PICTURE a fine line drawing of a premium SUV on a night ground, callouts for VIN, COC, MRN, handover
+   COLOUR near-black #0b0d10 hero and contact, white body, steel greys, one red #c8102e used sparingly
+   TYPE   Manrope 600 + Inter
+   LAYOUT laptop: text left, drawing right across the hero; phone: title, drawing, buttons, then stacked sections */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1013);--ink:light-dark(#101317,#eef0f2);--soft:light-dark(#5a616a,#a6adb5);--line:light-dark(#e6e8eb,#24282e);--panel:light-dark(#f5f6f7,#15181c);--night:#0b0d10;--night2:#13161a;--red:#c8102e}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-stretch:112%;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(28px,3.6vw,42px)}
-h3{font-size:19px;line-height:1.25}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;font-weight:600;letter-spacing:-.025em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,3.4vw,44px)}
+h3{font-size:18px;line-height:1.3;letter-spacing:-.01em}
 p{margin:0}
 a{color:inherit}
-.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.lead{font-size:17px;color:var(--soft);max-width:62ch}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:4px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer}
-.btn:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.band{padding:clamp(56px,8vw,120px) max(5vw,20px)}
+.wrap{max-width:1200px;margin:0 auto}
+.lead{font-size:17px;color:var(--soft);max-width:58ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .red{background:var(--red);color:#fff}
-.red:hover{background:#a50d25}
+.red:hover{background:#a90d27}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-.top{position:sticky;top:0;z-index:5;background:var(--g);color:#fff;border-bottom:1px solid #2a2f36}
-.top .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:none}
+.top{position:sticky;top:0;z-index:5;background:rgba(11,13,16,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.07)}
+.top .in{display:flex;align-items:center;gap:28px;padding:14px max(5vw,20px);max-width:1290px;margin:0 auto}
 .mark{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.mark svg{width:38px;height:38px;flex:none}
-.mark b{font:800 16px Archivo,sans-serif;font-stretch:112%;letter-spacing:.01em;white-space:nowrap}
-.nav{display:flex;gap:22px;flex-wrap:wrap}
-.nav a{text-decoration:none;font-size:14px;color:#c9ced4}
+.mark svg{width:34px;height:34px;flex:none}
+.mark b{display:block;font:600 15px/1.2 Manrope,sans-serif;letter-spacing:.06em;white-space:nowrap}
+.mark small{display:block;font:500 11px/1.4 Inter,sans-serif;letter-spacing:.04em;color:#8d949c;white-space:nowrap}
+.nav{display:flex;gap:26px;flex-wrap:wrap}
+.nav a{text-decoration:none;font-size:14px;color:#b9bfc6;transition:color .2s}
 .nav a:hover{color:#fff}
-.lang{display:flex;border:1px solid #3a4048;border-radius:4px;overflow:hidden;flex:none}
-.lang button{background:none;border:0;color:#c9ced4;font:600 13px Inter,sans-serif;min-width:44px;min-height:36px;cursor:pointer}
-.lang button[aria-pressed=true]{background:#fff;color:var(--g)}
-@media(max-width:760px){.nav{display:none}}
+.lang{display:flex;gap:2px;padding:3px;border:1px solid rgba(255,255,255,.14);border-radius:999px;flex:none}
+.lang button{background:none;border:0;color:#b9bfc6;font:600 12px Inter,sans-serif;min-width:44px;min-height:32px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--night)}
+@media(max-width:820px){.nav{display:none}}
 </style>
 <header class="top">
-  <div class="wrap">
+  <div class="in">
     <a class="mark" href="#home" aria-label="W. Center Limited">
-      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="5" fill="#fff"/><path d="M7 11h5l3.4 13L19 11h2l3.6 13L28 11h5l-6.2 19h-4.2L20 19.5 17.4 30h-4.2z" fill="#14171b"/><rect x="7" y="33" width="26" height="2.2" fill="#c8102e"/></svg>
-      <b>W. CENTER LIMITED</b>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="1.4"/><path d="M9.5 13h3.6l3.1 11.2L19.2 13h1.6l3 11.2L26.9 13h3.6l-5 15h-3.1L20 18.6 16.6 28h-3.1z" fill="#fff"/><path d="M13 31.5h14" stroke="#c8102e" stroke-width="1.6"/></svg>
+      <span><b>W. CENTER</b><small>LIMITED · HONG KONG</small></span>
     </a>
     <nav class="nav" aria-label="Main">
       <a href="#services" data-t="nav1">Services</a>
@@ -69,146 +72,143 @@ a{color:inherit}
 </header>
 
 <style>
-.hero{background:var(--g);color:#fff;padding-bottom:0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
-.hero h1{font-size:clamp(36px,5.2vw,62px)}
-.hero h1 span{display:block;color:#c9ced4;font-weight:700}
-.hero .lead{color:#c9ced4;margin-top:20px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.ghost{color:#fff;border-color:#4a515a}
+.hero{background:radial-gradient(1100px 520px at 72% 62%,#1f252d 0%,rgba(11,13,16,0) 70%),var(--night);color:#fff;padding-bottom:clamp(40px,5vw,72px);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(24px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(36px,4.3vw,56px)}
+.hero h1 em{font-style:normal;color:#8d949c}
+.hero .lead{color:#b9bfc6;margin-top:22px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.ghost{color:#fff;border-color:rgba(255,255,255,.22)}
 .ghost:hover{border-color:#fff}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#2f343b;margin-top:36px;border:1px solid #2f343b}
-.facts div{background:var(--g);padding:16px 14px}
-.facts b{display:block;font:800 20px Archivo,sans-serif;font-stretch:112%;white-space:nowrap}
-.facts span{font-size:13px;color:#a7aeb6}
-.scene{grid-column:1/-1;position:relative;height:clamp(230px,30vw,360px);margin-top:clamp(20px,3vw,40px)}
-.scene svg{position:absolute;inset:0;width:100%;height:100%}
-.stations{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-column:1/-1;border-top:1px solid #2f343b}
-.stations li{list-style:none;padding:14px 8px 22px;font-size:13px;color:#c9ced4;border-left:1px solid #2f343b}
-.stations li:first-child{border-left:0}
-.stations b{display:block;color:#fff;font:600 14px Inter,sans-serif}
-.stations{margin:0;padding:0}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.stations{grid-template-columns:repeat(3,minmax(0,1fr))}.stations li:nth-child(4){border-left:0}.stations li:nth-child(n+4){border-top:1px solid #2f343b}}
-@media(max-width:480px){.facts{grid-template-columns:minmax(0,1fr)}.stations{grid-template-columns:repeat(2,minmax(0,1fr))}.stations li{border-left:0;border-top:1px solid #2f343b}}
+.draw{position:relative;aspect-ratio:960/430}
+.draw svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.draw .cl text{font:500 19px Inter,sans-serif;fill:#d9dde1}
+.draw .cl .k{fill:#8d949c;font-size:15px;letter-spacing:.06em}
+@keyframes trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.draw .body path{stroke-dasharray:1;stroke-dashoffset:0;animation:trace 2.4s ease-out both}
+.hero .wrap.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;align-items:start;margin-top:clamp(32px,4vw,56px);border-top:1px solid rgba(255,255,255,.1)}
+.trust div{padding:20px 20px 0 0;font-size:14px;color:#b9bfc6}
+.trust b{display:block;color:#fff;font:600 15px Manrope,sans-serif;margin-bottom:2px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.draw{order:2}.copy{order:1}.hero .wrap.trust{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.draw .cl{display:none}.hero .wrap.trust{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band hero" id="home">
   <div class="wrap">
-    <div>
-      <h1><span data-t="h1a">Premium cars from Europe.</span><b data-t="h1b">One partner from selection to delivery.</b></h1>
-      <p class="lead" data-t="lead">W. Center Limited sources premium vehicles from established European dealers and accompanies every purchase until the car reaches its final buyer: selection, verification, purchase, documents, export and logistics.</p>
+    <div class="copy">
+      <h1><span data-t="h1a">Premium cars from Europe,</span> <em data-t="h1b">delivered with every document in order.</em></h1>
+      <p class="lead" data-t="lead">W. Center Limited sources premium vehicles from established European dealers and stays with each purchase until the car reaches its final buyer.</p>
       <div class="cta">
         <a class="btn red" href="#contact" data-t="cta1">Request a vehicle</a>
         <a class="btn ghost" href="#process" data-t="cta2">How we work</a>
       </div>
     </div>
-    <div class="facts">
-      <div><b data-t="f1a">Europe-wide</b><span data-t="f1b">dealer network</span></div>
-      <div><b data-t="f2a">End to end</b><span data-t="f2b">one point of contact</span></div>
-      <div><b data-t="f3a">EN · DE · RU</b><span data-t="f3b">working languages</span></div>
-    </div>
-    <div class="scene" aria-hidden="true"><svg id="car" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMax meet"></svg></div>
-    <ol class="stations">
-      <li><b data-t="s1">Selection</b><span data-t="s1d">brand, model, spec</span></li>
-      <li><b data-t="s2">Verification</b><span data-t="s2d">dealer and vehicle</span></li>
-      <li><b data-t="s3">Purchase</b><span data-t="s3d">contract and payment</span></li>
-      <li><b data-t="s4">Documents</b><span data-t="s4d">invoice, COC, export</span></li>
-      <li><b data-t="s5">Logistics</b><span data-t="s5d">pickup to port</span></li>
-      <li><b data-t="s6">Handover</b><span data-t="s6d">to the final buyer</span></li>
-    </ol>
+    <div class="draw" aria-hidden="true"><svg id="car" viewBox="40 60 960 430"></svg></div>
+  </div>
+  <div class="wrap trust">
+    <div><b data-t="t1a">Registered in Hong Kong</b><span>BR No. 75532094</span></div>
+    <div><b data-t="t2a">European dealer network</b><span data-t="t2b">Germany, Poland, Hungary, Slovakia</span></div>
+    <div><b data-t="t3a">Written contracts</b><span data-t="t3b">with dealers and with buyers</span></div>
+    <div><b data-t="t4a">EU sanctions compliance</b><span data-t="t4b">every buyer identified</span></div>
   </div>
 </section>
 
 <style>
-.svc .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:40px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-.card{background:var(--bg);padding:28px 26px 30px}
-.card svg{width:40px;height:40px;margin-bottom:18px}
+.svc .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:56px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--panel);border-radius:20px;padding:30px 28px 32px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(16,19,23,.35)}
+.card .ic{width:48px;height:48px;border-radius:14px;background:var(--bg);display:grid;place-items:center;margin-bottom:22px}
+.card svg{width:26px;height:26px}
 .card p{color:var(--soft);margin-top:10px;font-size:15px}
-.brands{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:36px;padding-top:24px;border-top:1px solid var(--line);font:700 15px Archivo,sans-serif;font-stretch:112%;color:var(--soft)}
-.brands em{font:500 14px Inter,sans-serif;font-style:normal;color:var(--soft);width:100%}
-@media(max-width:860px){.svc .head{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+.makes{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px 40px;margin-top:48px;padding-top:28px;border-top:1px solid var(--line)}
+.makes em{font:500 14px Inter,sans-serif;font-style:normal;color:var(--soft)}
+.makes span{font:600 20px Manrope,sans-serif;letter-spacing:-.01em}
+@media(max-width:900px){.svc .head{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band svc" id="services">
   <div class="wrap">
     <div class="head">
-      <h2 data-t="svch">What we do for you</h2>
-      <p class="lead" data-t="svcl">We work with leading dealerships and dealer groups across Europe and handle every step of the purchase, so our clients deal with one company instead of many.</p>
+      <h2 data-t="svch">One company for the whole purchase</h2>
+      <p class="lead" data-t="svcl">We work with leading dealerships and dealer groups across Europe and take care of every step, so our clients deal with one partner instead of many.</p>
     </div>
     <div class="grid" id="svcgrid"></div>
-    <div class="brands"><em data-t="brh">Makes we source most often</em><span>Mercedes-Benz</span><span>BMW</span><span>Porsche</span><span>Audi</span></div>
+    <div class="makes"><em data-t="brh">Makes we source most often</em><span>Mercedes-Benz</span><span>BMW</span><span>Porsche</span><span>Audi</span></div>
   </div>
 </section>
 
 <style>
-.proc{background:var(--panel)}
-.proc .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
-.proc .side{position:sticky;top:96px;align-self:start}
-.proc .side p{margin-top:16px}
-.steps{list-style:none;margin:0;padding:0;counter-reset:s}
-.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;padding:22px 0;border-top:1px solid var(--line)}
-.steps li:first-child{border-top:0;padding-top:0}
-.steps i{font:800 30px/1 Archivo,sans-serif;font-stretch:112%;font-style:normal;color:var(--red)}
-.steps p{color:var(--soft);margin-top:6px;font-size:15px}
-@media(max-width:860px){.proc .wrap{grid-template-columns:minmax(0,1fr)}.proc .side{position:static}}
+.proc{background:var(--night);color:#fff}
+.proc .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:56px}
+.proc .lead{color:#b9bfc6}
+.route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative}
+.route::before{content:"";position:absolute;left:0;right:0;top:15px;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.35),rgba(255,255,255,.35) 85%,var(--red))}
+.route li{position:relative;padding:48px 20px 0 0}
+.route li::before{content:attr(data-n);position:absolute;top:0;left:0;width:31px;height:31px;border-radius:50%;background:var(--night);border:1px solid rgba(255,255,255,.4);display:grid;place-items:center;font:600 13px Manrope,sans-serif;color:#fff}
+.route li:last-child::before{background:var(--red);border-color:var(--red)}
+.route h3{font-size:17px}
+.route p{color:#a6adb5;font-size:14px;margin-top:8px}
+@media(max-width:900px){.proc .head{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:minmax(0,1fr)}.route::before{left:15px;right:auto;top:0;bottom:0;width:1px;height:auto;background:linear-gradient(180deg,rgba(255,255,255,.35) 85%,var(--red))}.route li{padding:2px 0 32px 56px}}
 </style>
 <section class="band proc" id="process">
   <div class="wrap">
-    <div class="side">
-      <h2 data-t="prh">How a purchase runs</h2>
-      <p class="lead" data-t="prl">Every vehicle follows the same route. At each step you know where the car is, which documents exist and what comes next.</p>
+    <div class="head">
+      <h2 data-t="prh">The route every car follows</h2>
+      <p class="lead" data-t="prl">Six steps from your request to the handover. At each one you know where the car is, which documents exist and what comes next.</p>
     </div>
-    <ol class="steps" id="steps"></ol>
+    <ol class="route" id="steps"></ol>
   </div>
 </section>
 
 <style>
-.co .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
-.co p+p{margin-top:14px}
-.reg{border:1px solid var(--line);border-radius:4px}
-.reg div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:16px;padding:14px 18px;border-top:1px solid var(--line);font-size:15px}
-.reg div:first-child{border-top:0}
-.reg dt{color:var(--soft)}
-.reg dd{margin:0;font-weight:500}
-.reg dl{margin:0}
-.reg .todo{color:var(--soft);font-weight:400;font-style:italic}
-@media(max-width:860px){.co .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.reg div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.co .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:start}
+.co .lead+.lead{margin-top:16px}
+.cert{border:1px solid var(--line);border-radius:20px;padding:8px 28px;margin:0;background:var(--bg);box-shadow:0 30px 60px -40px rgba(16,19,23,.35);position:relative}
+.cert div{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line);font-size:15px}
+.cert div:first-child{border-top:0}
+.cert dt{color:var(--soft)}
+.cert dd{margin:0;font-weight:500}
+.num{font-variant-numeric:tabular-nums;letter-spacing:.02em}
+@media(max-width:900px){.co .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.cert{padding:4px 20px}.cert div{grid-template-columns:minmax(0,1fr);gap:2px}}
 </style>
 <section class="band co" id="company">
   <div class="wrap">
     <div>
       <h2 data-t="coh">A company you can verify</h2>
-      <p class="lead" style="margin-top:16px" data-t="co1">W. Center Limited is a limited company registered in Hong Kong. We buy vehicles from VAT-registered European dealers under written contracts and issue our own invoices to buyers.</p>
-      <p class="lead" data-t="co2">We work with every client under a signed agreement, identify the buyer and the source of funds, and comply with the sanctions and export-control rules of the European Union. Documents for banks and partners are available on request.</p>
+      <p class="lead" style="margin-top:20px" data-t="co1">W. Center Limited is a limited company registered in Hong Kong. We buy vehicles from VAT-registered European dealers under written contracts and issue our own invoices to buyers.</p>
+      <p class="lead" data-t="co2">Every client works with us under a signed agreement. We identify the buyer and the source of funds and comply with the sanctions and export-control rules of the European Union. Documents for banks and partners are available on request.</p>
     </div>
-    <dl class="reg">
+    <dl class="cert">
       <div><dt data-t="r1">Legal name</dt><dd>W. CENTER LIMITED</dd></div>
       <div><dt data-t="r2">Registered in</dt><dd data-t="r2v">Hong Kong SAR</dd></div>
-      <div><dt data-t="r3">Business registration No.</dt><dd>75532094</dd></div>
-      <div><dt data-t="r4">Office address</dt><dd>Room 7B, One Capital Place, 18 Luard Road, Wan Chai, Hong Kong</dd></div>
+      <div><dt data-t="r3">Business registration No.</dt><dd class="num">75532094</dd></div>
+      <div><dt data-t="r4">Office</dt><dd>Room 7B, One Capital Place, 18 Luard Road, Wan Chai, Hong Kong</dd></div>
       <div><dt data-t="r5">E-mail</dt><dd><a href="mailto:w.center.limited@protonmail.com">w.center.limited@protonmail.com</a></dd></div>
-      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/19543130963">+1 954 313 0963</a></dd></div>
+      <div><dt>WhatsApp</dt><dd class="num"><a href="https://wa.me/19543130963">+1 954 313 0963</a></dd></div>
     </dl>
   </div>
 </section>
 
 <style>
-.ct{background:var(--g);color:#fff}
-.ct .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px)}
-.ct .lead{color:#c9ced4;margin-top:16px}
-.ways{margin-top:28px;display:grid;gap:12px}
-.ways a,.ways span{display:flex;gap:12px;align-items:center;color:#fff;text-decoration:none;font-weight:500;overflow-wrap:anywhere}
-.ways small{color:#a7aeb6;font-size:13px;display:block}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-label{display:grid;gap:6px;font-size:14px;color:#c9ced4}
+.ct{background:var(--night);color:#fff}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,88px)}
+.ct .lead{color:#b9bfc6;margin-top:18px}
+.ways{margin-top:32px;display:grid;gap:12px}
+.ways a{display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid rgba(255,255,255,.12);border-radius:16px;color:#fff;text-decoration:none;font-weight:500;overflow-wrap:anywhere;transition:border-color .2s}
+.ways a:hover{border-color:rgba(255,255,255,.4)}
+.ways svg{width:22px;height:22px;flex:none}
+.ways small{display:block;color:#8d949c;font-size:13px;font-weight:400}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;background:var(--night2);border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:clamp(20px,3vw,32px)}
+label{display:grid;gap:8px;font-size:13px;color:#b9bfc6}
 label.full{grid-column:1/-1}
-input,textarea,select{font:16px Inter,sans-serif;color:#fff;background:var(--g2);border:1px solid #3a4048;border-radius:4px;padding:12px 14px;min-height:46px;width:100%}
+input,textarea{font:16px Inter,sans-serif;color:#fff;background:#0b0d10;border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+input::placeholder,textarea::placeholder{color:#5f666e}
 textarea{min-height:120px;resize:vertical}
 .send{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-#msg{font-size:14px;color:#c9ced4}
-@media(max-width:860px){.ct .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}}
+#msg{font-size:14px;color:#b9bfc6}
+@media(max-width:900px){.ct .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band ct" id="contact">
   <div class="wrap">
@@ -216,50 +216,81 @@ textarea{min-height:120px;resize:vertical}
       <h2 data-t="cth">Tell us which car you need</h2>
       <p class="lead" data-t="ctl">Send the make, model and budget. We reply with available vehicles from our dealer network and the full delivery terms.</p>
       <div class="ways">
-        <a href="mailto:w.center.limited@protonmail.com"><span>✉</span><span>w.center.limited@protonmail.com<small data-t="mail">e-mail, answered on working days</small></span></a>
-        <a href="https://wa.me/19543130963"><span>☎</span><span>+1 954 313 0963<small>WhatsApp</small></span></a>
+        <a href="https://wa.me/19543130963"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8z"/><path d="M9.2 8.6c-.2 2.8 3.4 6.6 6.3 6.3l.7-1.5-1.8-.9-.8.8c-1.2-.5-2.3-1.6-2.8-2.8l.8-.8-.9-1.8z" fill="#fff" stroke="none"/></svg><span>+1 954 313 0963<small>WhatsApp</small></span></a>
+        <a href="mailto:w.center.limited@protonmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg><span>w.center.limited@protonmail.com<small data-t="mail">e-mail, answered on working days</small></span></a>
       </div>
     </div>
     <form id="f" novalidate>
-      <label><span data-t="fn">Name or company</span><input id="f-name" autocomplete="name" required></label>
-      <label><span data-t="fe">E-mail</span><input id="f-mail" type="email" autocomplete="email" required></label>
+      <label><span data-t="fn">Name or company</span><input id="f-name" autocomplete="name"></label>
+      <label><span data-t="fe">E-mail</span><input id="f-mail" type="email" autocomplete="email"></label>
       <label><span data-t="fm">Make and model</span><input id="f-car" placeholder="Mercedes-Benz GLE 450d"></label>
       <label><span data-t="fb">Budget, EUR</span><input id="f-budget" inputmode="numeric" placeholder="120 000"></label>
       <label class="full"><span data-t="fx">Specification, colour, country of delivery</span><textarea id="f-note"></textarea></label>
-      <div class="send"><button class="btn red" type="submit" data-t="fs">Prepare e-mail</button><span id="msg" role="status"></span></div>
+      <div class="send"><button class="btn red" type="submit" data-t="fs">Send request</button><span id="msg" role="status"></span></div>
     </form>
   </div>
 </section>
 
 <style>
-.foot{background:#0b0d10;color:#a7aeb6;font-size:13px;padding:24px max(5vw,16px)}
-.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.foot{background:#070809;color:#8d949c;font-size:13px;padding:28px max(5vw,20px)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
 </style>
-<footer class="foot"><div class="wrap"><span>© <span id="yr"></span> W. CENTER LIMITED · BR No. 75532094 · Room 7B, One Capital Place, 18 Luard Road, Wan Chai, Hong Kong</span><span data-t="fl">Vehicles are sold FCA under written contract. Prices and availability on request.</span></div></footer>
+<footer class="foot"><div class="wrap"><span>© <span id="yr"></span> W. CENTER LIMITED · BR No. 75532094 · Room 7B, One Capital Place, 18 Luard Road, Wan Chai, Hong Kong</span><span data-t="fl">Vehicles are sold under written contract. Prices and availability on request.</span></div></footer>
 
 <script>
 {
 const T={
-en:{nav1:"Services",nav2:"How we work",nav3:"Company",nav4:"Contact",h1a:"Premium cars from Europe.",h1b:"One partner from selection to delivery.",lead:"W. Center Limited sources premium vehicles from established European dealers and accompanies every purchase until the car reaches its final buyer: selection, verification, purchase, documents, export and logistics.",cta1:"Request a vehicle",cta2:"How we work",f1a:"Europe-wide",f1b:"dealer network",f2a:"End to end",f2b:"one point of contact",f3a:"EN · DE · RU",f3b:"working languages",s1:"Selection",s1d:"brand, model, spec",s2:"Verification",s2d:"dealer and vehicle",s3:"Purchase",s3d:"contract and payment",s4:"Documents",s4d:"invoice, COC, export",s5:"Logistics",s5d:"pickup to port",s6:"Handover",s6d:"to the final buyer",svch:"What we do for you",svcl:"We work with leading dealerships and dealer groups across Europe and handle every step of the purchase, so our clients deal with one company instead of many.",brh:"Makes we source most often",prh:"How a purchase runs",prl:"Every vehicle follows the same route. At each step you know where the car is, which documents exist and what comes next.",coh:"A company you can verify",co1:"W. Center Limited is a limited company registered in Hong Kong. We buy vehicles from VAT-registered European dealers under written contracts and issue our own invoices to buyers.",co2:"We work with every client under a signed agreement, identify the buyer and the source of funds, and comply with the sanctions and export-control rules of the European Union. Documents for banks and partners are available on request.",r1:"Legal name",r2:"Registered in",r2v:"Hong Kong SAR",r3:"Business registration No.",r4:"Office address",r5:"E-mail",tbc:"to be added",cth:"Tell us which car you need",ctl:"Send the make, model and budget. We reply with available vehicles from our dealer network and the full delivery terms.",mail:"e-mail, answered on working days",fn:"Name or company",fe:"E-mail",fm:"Make and model",fb:"Budget, EUR",fx:"Specification, colour, country of delivery",fs:"Prepare e-mail",fl:"Vehicles are sold FCA under written contract. Prices and availability on request.",ok:"Your e-mail program opens with the request. If it does not, write to w.center.limited@protonmail.com.",bad:"Please enter your name and a valid e-mail.",subj:"Vehicle request"},
-de:{nav1:"Leistungen",nav2:"Ablauf",nav3:"Unternehmen",nav4:"Kontakt",h1a:"Premium-Fahrzeuge aus Europa.",h1b:"Ein Partner von der Auswahl bis zur Übergabe.",lead:"W. Center Limited beschafft Premium-Fahrzeuge bei etablierten europäischen Händlern und begleitet jeden Kauf, bis das Fahrzeug beim Endkunden ankommt: Auswahl, Prüfung, Kauf, Dokumente, Export und Logistik.",cta1:"Fahrzeug anfragen",cta2:"Ablauf ansehen",f1a:"Europaweit",f1b:"Händlernetz",f2a:"Alles aus einer Hand",f2b:"ein Ansprechpartner",f3a:"EN · DE · RU",f3b:"Arbeitssprachen",s1:"Auswahl",s1d:"Marke, Modell, Ausstattung",s2:"Prüfung",s2d:"Händler und Fahrzeug",s3:"Kauf",s3d:"Vertrag und Zahlung",s4:"Dokumente",s4d:"Rechnung, COC, Export",s5:"Logistik",s5d:"Abholung bis Hafen",s6:"Übergabe",s6d:"an den Endkunden",svch:"Was wir für Sie tun",svcl:"Wir arbeiten mit führenden Autohäusern und Händlergruppen in ganz Europa und übernehmen jeden Schritt des Kaufs – unsere Kunden haben ein Unternehmen als Partner statt vieler.",brh:"Marken, die wir am häufigsten beschaffen",prh:"So läuft ein Kauf ab",prl:"Jedes Fahrzeug folgt demselben Weg. Bei jedem Schritt wissen Sie, wo das Fahrzeug ist, welche Dokumente vorliegen und was als Nächstes kommt.",coh:"Ein Unternehmen, das Sie prüfen können",co1:"W. Center Limited ist eine in Hongkong eingetragene Gesellschaft mit beschränkter Haftung. Wir kaufen Fahrzeuge bei umsatzsteuerlich registrierten europäischen Händlern mit schriftlichen Verträgen und stellen unseren Käufern eigene Rechnungen aus.",co2:"Mit jedem Kunden arbeiten wir auf Grundlage einer unterzeichneten Vereinbarung, identifizieren den Käufer und die Herkunft der Mittel und halten die Sanktions- und Exportkontrollvorschriften der Europäischen Union ein. Unterlagen für Banken und Partner erhalten Sie auf Anfrage.",r1:"Firmenname",r2:"Eingetragen in",r2v:"Hongkong (SAR)",r3:"Handelsregisternummer (BR)",r4:"Büroadresse",r5:"E-Mail",tbc:"folgt",cth:"Welches Fahrzeug suchen Sie?",ctl:"Nennen Sie Marke, Modell und Budget. Wir antworten mit verfügbaren Fahrzeugen aus unserem Händlernetz und den vollständigen Lieferbedingungen.",mail:"E-Mail, Antwort an Werktagen",fn:"Name oder Firma",fe:"E-Mail",fm:"Marke und Modell",fb:"Budget, EUR",fx:"Ausstattung, Farbe, Lieferland",fs:"E-Mail vorbereiten",fl:"Fahrzeuge werden FCA mit schriftlichem Vertrag verkauft. Preise und Verfügbarkeit auf Anfrage.",ok:"Ihr E-Mail-Programm öffnet sich mit der Anfrage. Falls nicht, schreiben Sie an w.center.limited@protonmail.com.",bad:"Bitte Name und eine gültige E-Mail-Adresse angeben.",subj:"Fahrzeuganfrage"}
+en:{nav1:"Services",nav2:"How we work",nav3:"Company",nav4:"Contact",h1a:"Premium cars from Europe,",h1b:"delivered with every document in order.",lead:"W. Center Limited sources premium vehicles from established European dealers and stays with each purchase until the car reaches its final buyer.",cta1:"Request a vehicle",cta2:"How we work",t1a:"Registered in Hong Kong",t2a:"European dealer network",t2b:"Germany, Poland, Hungary, Slovakia",t3a:"Written contracts",t3b:"with dealers and with buyers",t4a:"EU sanctions compliance",t4b:"every buyer identified",svch:"One company for the whole purchase",svcl:"We work with leading dealerships and dealer groups across Europe and take care of every step, so our clients deal with one partner instead of many.",brh:"Makes we source most often",prh:"The route every car follows",prl:"Six steps from your request to the handover. At each one you know where the car is, which documents exist and what comes next.",coh:"A company you can verify",co1:"W. Center Limited is a limited company registered in Hong Kong. We buy vehicles from VAT-registered European dealers under written contracts and issue our own invoices to buyers.",co2:"Every client works with us under a signed agreement. We identify the buyer and the source of funds and comply with the sanctions and export-control rules of the European Union. Documents for banks and partners are available on request.",r1:"Legal name",r2:"Registered in",r2v:"Hong Kong SAR",r3:"Business registration No.",r4:"Office",r5:"E-mail",cth:"Tell us which car you need",ctl:"Send the make, model and budget. We reply with available vehicles from our dealer network and the full delivery terms.",mail:"e-mail, answered on working days",fn:"Name or company",fe:"E-mail",fm:"Make and model",fb:"Budget, EUR",fx:"Specification, colour, country of delivery",fs:"Send request",fl:"Vehicles are sold under written contract. Prices and availability on request.",ok:"Your e-mail program opens with the request. If it does not, write to w.center.limited@protonmail.com.",bad:"Please enter your name and a valid e-mail.",subj:"Vehicle request",c1:"VIN and history verified",c2:"Dealer invoice · COC",c3:"Export declaration · MRN",c4:"Handover to the buyer",k1:"CHECK",k2:"DOCUMENTS",k3:"EXPORT",k4:"DELIVERY"},
+de:{nav1:"Leistungen",nav2:"Ablauf",nav3:"Unternehmen",nav4:"Kontakt",h1a:"Premium-Fahrzeuge aus Europa,",h1b:"geliefert mit vollständigen Unterlagen.",lead:"W. Center Limited beschafft Premium-Fahrzeuge bei etablierten europäischen Händlern und begleitet jeden Kauf, bis das Fahrzeug beim Endkunden ankommt.",cta1:"Fahrzeug anfragen",cta2:"Ablauf ansehen",t1a:"Eingetragen in Hongkong",t2a:"Europäisches Händlernetz",t2b:"Deutschland, Polen, Ungarn, Slowakei",t3a:"Schriftliche Verträge",t3b:"mit Händlern und Käufern",t4a:"EU-Sanktionskonformität",t4b:"jeder Käufer identifiziert",svch:"Ein Unternehmen für den gesamten Kauf",svcl:"Wir arbeiten mit führenden Autohäusern und Händlergruppen in ganz Europa und übernehmen jeden Schritt – unsere Kunden haben einen Partner statt vieler.",brh:"Marken, die wir am häufigsten beschaffen",prh:"Der Weg jedes Fahrzeugs",prl:"Sechs Schritte von Ihrer Anfrage bis zur Übergabe. Bei jedem wissen Sie, wo das Fahrzeug ist, welche Unterlagen vorliegen und was als Nächstes kommt.",coh:"Ein Unternehmen, das Sie prüfen können",co1:"W. Center Limited ist eine in Hongkong eingetragene Gesellschaft mit beschränkter Haftung. Wir kaufen Fahrzeuge bei umsatzsteuerlich registrierten europäischen Händlern mit schriftlichen Verträgen und stellen unseren Käufern eigene Rechnungen aus.",co2:"Jeder Kunde arbeitet mit uns auf Grundlage einer unterzeichneten Vereinbarung. Wir identifizieren den Käufer und die Herkunft der Mittel und halten die Sanktions- und Exportkontrollvorschriften der Europäischen Union ein. Unterlagen für Banken und Partner erhalten Sie auf Anfrage.",r1:"Firmenname",r2:"Eingetragen in",r2v:"Hongkong (SAR)",r3:"Handelsregister-Nr. (BR)",r4:"Büro",r5:"E-Mail",cth:"Welches Fahrzeug suchen Sie?",ctl:"Nennen Sie Marke, Modell und Budget. Wir antworten mit verfügbaren Fahrzeugen aus unserem Händlernetz und den vollständigen Lieferbedingungen.",mail:"E-Mail, Antwort an Werktagen",fn:"Name oder Firma",fe:"E-Mail",fm:"Marke und Modell",fb:"Budget, EUR",fx:"Ausstattung, Farbe, Lieferland",fs:"Anfrage senden",fl:"Fahrzeuge werden mit schriftlichem Vertrag verkauft. Preise und Verfügbarkeit auf Anfrage.",ok:"Ihr E-Mail-Programm öffnet sich mit der Anfrage. Falls nicht, schreiben Sie an w.center.limited@protonmail.com.",bad:"Bitte Name und eine gültige E-Mail-Adresse angeben.",subj:"Fahrzeuganfrage",c1:"FIN und Historie geprüft",c2:"Händlerrechnung · COC",c3:"Ausfuhranmeldung · MRN",c4:"Übergabe an den Käufer",k1:"PRÜFUNG",k2:"UNTERLAGEN",k3:"EXPORT",k4:"LIEFERUNG"}
 };
 const SV={
-en:[["Vehicle sourcing","We find the exact make, model and specification you need among our partner dealers across Europe, with a written offer."],["Dealer and vehicle check","We confirm the dealer, the vehicle's history, mileage and specification before any money moves."],["Purchase and contract","We sign the purchase contract with the dealer and pay the dealer directly from our company."],["Documents","Commercial invoice, certificate of conformity (COC) and the export declaration, prepared and checked."],["Export and logistics","Pickup at the dealer, transport to the port or the agreed point, export formalities."],["Handover","The car and its full document set are handed to the final buyer, with confirmation in writing."]],
-de:[["Fahrzeugsuche","Wir finden genau die Marke, das Modell und die Ausstattung bei unseren Partnerhändlern in Europa – mit schriftlichem Angebot."],["Prüfung von Händler und Fahrzeug","Wir prüfen Händler, Fahrzeughistorie, Laufleistung und Ausstattung, bevor Geld fließt."],["Kauf und Vertrag","Wir schließen den Kaufvertrag mit dem Händler und bezahlen den Händler direkt aus unserem Unternehmen."],["Dokumente","Handelsrechnung, Übereinstimmungsbescheinigung (COC) und Ausfuhranmeldung – erstellt und geprüft."],["Export und Logistik","Abholung beim Händler, Transport zum Hafen oder vereinbarten Ort, Ausfuhrformalitäten."],["Übergabe","Fahrzeug und vollständige Unterlagen werden dem Endkunden übergeben, mit schriftlicher Bestätigung."]]
+en:[["Vehicle sourcing","The exact make, model and specification you need, found among our partner dealers across Europe, with a written offer."],["Dealer and vehicle check","We confirm the dealer, the vehicle's history, mileage and specification before any money moves."],["Purchase and contract","We sign the purchase contract with the dealer and pay the dealer directly from our company."],["Documents","Commercial invoice, certificate of conformity (COC) and export declaration, prepared and checked."],["Export and logistics","Pickup at the dealer, transport to the port or the agreed point, export formalities."],["Handover","The car and its full document set go to the final buyer, confirmed in writing."]],
+de:[["Fahrzeugsuche","Genau die Marke, das Modell und die Ausstattung, die Sie suchen – bei unseren Partnerhändlern in Europa, mit schriftlichem Angebot."],["Prüfung von Händler und Fahrzeug","Wir prüfen Händler, Fahrzeughistorie, Laufleistung und Ausstattung, bevor Geld fließt."],["Kauf und Vertrag","Wir schließen den Kaufvertrag mit dem Händler und bezahlen ihn direkt aus unserem Unternehmen."],["Dokumente","Handelsrechnung, Übereinstimmungsbescheinigung (COC) und Ausfuhranmeldung – erstellt und geprüft."],["Export und Logistik","Abholung beim Händler, Transport zum Hafen oder vereinbarten Ort, Ausfuhrformalitäten."],["Übergabe","Fahrzeug und vollständige Unterlagen gehen an den Endkunden, schriftlich bestätigt."]]
 };
 const ST={
-en:[["Selection","You name the car or the requirements. We send matching vehicles from dealers in Germany, Poland, Hungary, Slovakia and other EU countries with price and delivery time."],["Verification","We check the dealer's registration and the vehicle itself: specification, history, condition."],["Purchase","After your confirmation we sign with the dealer and pay the dealer from our company account. You receive our invoice."],["Documents","We collect the dealer's invoice and COC and arrange the export declaration with the correct buyer and destination."],["Logistics","The car is collected from the dealer and delivered to the port or the agreed point; you see each stage."],["Handover","The final buyer receives the car with all documents. Proof of export closes the purchase."]],
-de:[["Auswahl","Sie nennen das Fahrzeug oder Ihre Anforderungen. Wir senden passende Fahrzeuge von Händlern in Deutschland, Polen, Ungarn, der Slowakei und anderen EU-Ländern mit Preis und Lieferzeit."],["Prüfung","Wir prüfen die Registrierung des Händlers und das Fahrzeug selbst: Ausstattung, Historie, Zustand."],["Kauf","Nach Ihrer Bestätigung unterschreiben wir mit dem Händler und bezahlen ihn von unserem Firmenkonto. Sie erhalten unsere Rechnung."],["Dokumente","Wir sammeln Händlerrechnung und COC und veranlassen die Ausfuhranmeldung mit dem richtigen Käufer und Bestimmungsort."],["Logistik","Das Fahrzeug wird beim Händler abgeholt und zum Hafen oder vereinbarten Ort gebracht; Sie sehen jede Etappe."],["Übergabe","Der Endkunde erhält das Fahrzeug mit allen Unterlagen. Der Ausfuhrnachweis schließt den Kauf ab."]]
+en:[["Selection","You name the car or the requirements; we send matching vehicles with price and delivery time."],["Verification","We check the dealer's registration and the vehicle: specification, history, condition."],["Purchase","After your confirmation we sign with the dealer and pay from our company account."],["Documents","Dealer invoice and COC collected; export declaration made out to the right buyer."],["Logistics","Collected from the dealer and taken to the port or the agreed point."],["Handover","The final buyer receives the car with all documents."]],
+de:[["Auswahl","Sie nennen das Fahrzeug oder Ihre Anforderungen; wir senden passende Fahrzeuge mit Preis und Lieferzeit."],["Prüfung","Wir prüfen die Registrierung des Händlers und das Fahrzeug: Ausstattung, Historie, Zustand."],["Kauf","Nach Ihrer Bestätigung unterschreiben wir mit dem Händler und zahlen von unserem Firmenkonto."],["Dokumente","Händlerrechnung und COC liegen vor; Ausfuhranmeldung auf den richtigen Käufer."],["Logistik","Abholung beim Händler und Transport zum Hafen oder vereinbarten Ort."],["Übergabe","Der Endkunde erhält das Fahrzeug mit allen Unterlagen."]]
 };
-const IC=['<circle cx="17" cy="17" r="10"/><path d="M25 25l9 9"/>','<path d="M8 20l7 7 17-17"/>','<path d="M10 6h16l6 6v22H10z"/><path d="M15 18h12M15 24h12"/>','<path d="M8 8h24v24H8z"/><path d="M14 16h12M14 22h8"/>','<path d="M4 26h22V12h6l5 7v7h-3"/><circle cx="11" cy="28" r="3"/><circle cx="30" cy="28" r="3"/>','<path d="M6 22l8-8 6 5 14-11"/><path d="M26 8h8v8"/>'];
+const IC=['<circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/>','<path d="M4 12.5l5 5L20 6.5"/>','<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/>','<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/>','<path d="M2 16h13V7h4l3 4.5V16h-2"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/>','<path d="M4 13l4 4 4-4M8 17V5"/><path d="M14 9h7M14 13h5M14 17h7"/>'];
 let L="en";
 try{const s=localStorage.getItem("wc-lang");if(s==="de"||s==="en")L=s}catch(e){}
-const svcgrid=document.getElementById("svcgrid"),steps=document.getElementById("steps");
+const svcgrid=document.getElementById("svcgrid"),steps=document.getElementById("steps"),car=document.getElementById("car");
+function drawCar(){
+  const t=T[L];
+  const wheel=(x)=>`<g transform="translate(${x} 352)"><circle r="60" fill="#0b0d10" stroke="rgba(255,255,255,.75)" stroke-width="1.6"/><circle r="40" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="1.2"/>${[0,36,72,108,144,180,216,252,288,324].map(a=>`<path d="M0 -12L0 -39" stroke="rgba(255,255,255,.35)" stroke-width="1" transform="rotate(${a})"/>`).join("")}<circle r="9" fill="none" stroke="#fff" stroke-width="1.2"/></g>`;
+  const call=(x,y,lx,ly,k,txt,anchor)=>`<g class="cl"><circle cx="${x}" cy="${y}" r="4.5" fill="#c8102e"/><circle cx="${x}" cy="${y}" r="10" fill="none" stroke="#c8102e" stroke-opacity=".45"/><path d="M${x} ${y}L${lx} ${ly}" stroke="rgba(255,255,255,.35)" stroke-width="1"/><text x="${lx+(anchor==="end"?-8:8)}" y="${ly-8}" text-anchor="${anchor}" class="k">${k}</text><text x="${lx+(anchor==="end"?-8:8)}" y="${ly+16}" text-anchor="${anchor}">${txt}</text></g>`;
+  car.innerHTML=`
+<defs>
+<linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3139" stop-opacity=".9"/><stop offset="1" stop-color="#0b0d10" stop-opacity=".2"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a4552"/><stop offset="1" stop-color="#161b21"/></linearGradient>
+<radialGradient id="shadow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".7"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="500" cy="414" rx="440" ry="22" fill="url(#shadow)"/>
+<path d="M40 414H960" stroke="rgba(255,255,255,.12)"/>
+<g class="body" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path pathLength="1" d="M150 352 L118 350 Q100 348 98 330 L100 296 Q102 270 120 258 L150 214 Q164 192 196 182 L260 170 Q300 140 360 132 L600 128 Q650 128 690 156 L750 204 Q790 210 860 222 Q906 230 918 258 L926 300 Q928 334 912 344 L880 350 Q868 290 800 286 Q722 284 702 350 L310 352 Q296 284 220 284 Q152 288 150 352 Z" fill="url(#sheen)" stroke="#fff" stroke-width="1.8"/>
+<path pathLength="1" d="M214 196 L272 176 Q312 152 362 146 L560 142 Q620 142 664 176 L702 206 Q706 212 696 212 L236 214 Q206 212 214 196 Z" fill="url(#gl)" stroke="rgba(255,255,255,.8)" stroke-width="1.4"/>
+<path pathLength="1" d="M440 144 L438 212 M592 142 L604 212" stroke="rgba(255,255,255,.6)" stroke-width="1.4"/>
+<path pathLength="1" d="M112 262 Q500 252 916 262" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/>
+<path pathLength="1" d="M438 214 L436 350 M606 214 L612 350" stroke="rgba(255,255,255,.28)" stroke-width="1.1"/>
+<path pathLength="1" d="M846 226 Q884 230 906 246 L874 246 Q856 240 846 226 Z" fill="#fff" fill-opacity=".9" stroke="#fff" stroke-width="1"/>
+<path pathLength="1" d="M104 274 L132 262 L134 282 L104 290 Z" fill="#c8102e" stroke="#c8102e" stroke-width="1"/>
+<path pathLength="1" d="M700 206 Q716 196 726 206 L716 214 Z" fill="rgba(255,255,255,.7)" stroke="#fff" stroke-width="1"/>
+<path pathLength="1" d="M486 236 h30 M650 236 h30" stroke="rgba(255,255,255,.6)" stroke-width="3"/>
+<path pathLength="1" d="M330 128 L600 124" stroke="rgba(255,255,255,.55)" stroke-width="2.2"/>
+</g>
+${wheel(222)}${wheel(796)}
+${call(690,180,700,92,t.k1,t.c1,"start")}
+${call(520,300,470,462,t.k2,t.c2,"start")}
+${call(150,230,90,104,t.k3,t.c3,"start")}
+${call(796,352,980,462,t.k4,t.c4,"end")}`;
+}
 function render(){
   document.documentElement.lang=L;
   document.querySelectorAll("[data-t]").forEach(el=>{const v=T[L][el.dataset.t];if(v)el.textContent=v});
-  svcgrid.innerHTML=SV[L].map((s,i)=>`<article class="card"><svg viewBox="0 0 40 40" fill="none" stroke="#c8102e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${IC[i]}</svg><h3>${s[0]}</h3><p>${s[1]}</p></article>`).join("");
-  steps.innerHTML=ST[L].map((s,i)=>`<li><i>${i+1}</i><div><h3>${s[0]}</h3><p>${s[1]}</p></div></li>`).join("");
+  svcgrid.innerHTML=SV[L].map((s,i)=>`<article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#c8102e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${IC[i]}</svg></div><h3>${s[0]}</h3><p>${s[1]}</p></article>`).join("");
+  steps.innerHTML=ST[L].map((s,i)=>`<li data-n="${i+1}"><h3>${s[0]}</h3><p>${s[1]}</p></li>`).join("");
+  drawCar();
   document.getElementById("l-en").setAttribute("aria-pressed",L==="en");
   document.getElementById("l-de").setAttribute("aria-pressed",L==="de");
 }
@@ -267,34 +298,7 @@ function setL(x){L=x;try{localStorage.setItem("wc-lang",x)}catch(e){}render()}
 document.getElementById("l-en").addEventListener("click",()=>setL("en"));
 document.getElementById("l-de").addEventListener("click",()=>setL("de"));
 document.getElementById("yr").textContent=new Date().getFullYear();
-
-const car=document.getElementById("car");
-const wheel=(x)=>`<g transform="translate(${x} 292)"><circle r="44" fill="#0b0d10"/><circle r="30" fill="#2b3038"/><circle r="30" fill="none" stroke="#9aa3ad" stroke-width="3"/>${[0,72,144,216,288].map(a=>`<path d="M0 0L0 -26" stroke="#c9ced4" stroke-width="7" stroke-linecap="round" transform="rotate(${a})"/>`).join("")}<circle r="7" fill="#c8102e"/></g>`;
-car.innerHTML=`
-<defs>
-<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9ecef"/><stop offset=".55" stop-color="#b9c0c7"/><stop offset="1" stop-color="#6d757e"/></linearGradient>
-<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b4450"/><stop offset="1" stop-color="#11151a"/></linearGradient>
-<linearGradient id="floor" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14171b"/><stop offset=".5" stop-color="#262b32"/><stop offset="1" stop-color="#14171b"/></linearGradient>
-</defs>
-<rect x="0" y="300" width="1200" height="60" fill="url(#floor)"/>
-<path d="M0 336H1200" stroke="#3a4048" stroke-width="2" stroke-dasharray="14 10"/>
-${[100,300,500,700,900,1100].map((x,i)=>`<g><circle cx="${x}" cy="336" r="${i===5?9:6}" fill="${i===5?'#c8102e':'#14171b'}" stroke="${i===5?'#c8102e':'#9aa3ad'}" stroke-width="3"/></g>`).join("")}
-<ellipse cx="600" cy="334" rx="380" ry="14" fill="#000" opacity=".45"/>
-<path d="M262 300 L262 246 Q264 214 300 204 L392 186 Q430 132 492 112 L700 104 Q760 104 800 142 L858 190 L930 204 Q968 214 972 246 L972 300 Z" fill="url(#body)"/>
-<path d="M410 184 Q444 138 496 124 L592 120 L592 184 Z" fill="url(#glass)"/>
-<path d="M606 120 L696 118 Q744 120 776 152 L810 184 L606 184 Z" fill="url(#glass)"/>
-<path d="M262 238 L972 238" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
-<path d="M300 262 L940 262" stroke="#4d555f" stroke-width="2"/>
-<path d="M944 214 L968 218 L968 236 L940 232 Z" fill="#f1f3f5"/>
-<path d="M264 222 L286 218 L288 236 L264 238 Z" fill="#c8102e"/>
-<path d="M600 186 L600 290" stroke="#5c646e" stroke-width="2"/>
-<path d="M640 206 h30" stroke="#5c646e" stroke-width="4" stroke-linecap="round"/>
-<path d="M440 206 h30" stroke="#5c646e" stroke-width="4" stroke-linecap="round"/>
-<path d="M500 108 L700 100" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
-${wheel(380)}${wheel(850)}
-`;
 render();
-
 const f=document.getElementById("f"),msg=document.getElementById("msg");
 f.addEventListener("submit",e=>{
   e.preventDefault();
